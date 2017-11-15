@@ -7,3 +7,46 @@ https://en.m.wikipedia.org/wiki/Algorithmic Gold bible standard and you on a rol
 https://en.m.wikipedia.org/wiki/Louvre
 So what was the study on love about? https://en.m.wikipedia.org/wiki/Golden_Fleece_Award
 What does this have to do with new world order and taxes. https://en.m.wikipedia.org/wiki/National_Science_Foundation What happened to the intern that came up on the moon rocks? https://en.m.wikipedia.org/wiki/Love#Psychological_basis Also what kind of love study there are different kinds I was assuming gods love for human kind. Like John 3:16. What algorthm are you in I used a truth standard gold and Bible and web references and my own experiance and understanding of where i come from I don't how much more backing up a person needs to make someone understand I understand that it's taking to many black holes to turn on the light in our heads. Didn't we generate one in the Bermuda? Didn't the energy light up the ocean ? Does the uranium have role in this ? Maybe one day they are gonna blow up the planet secretly idk if it happens fast it will be like one of those telephone Hail Mary move quick pause god rescued you and you never new it happened I call it blink eye move. When you run for your life blue flashes above you blink and your stepping over a big telephone wire you began to understand the blink eye move. I went to a constant for a min. 
+
+DICTIONARY
+constant×
+con·stant
+ˈkänstənt/Submit
+adjective
+adjective: constant
+1.
+occurring continuously over a period of time.
+"the pain is constant"
+synonyms:	continual, continuous, persistent, sustained, around/round-the-clock; More
+ceaseless, unceasing, perpetual, incessant, never-ending, eternal, endless, unabating, nonstop, unrelieved;
+interminable, unremitting, relentless
+"the constant background noise"
+steadfast, steady, resolute, determined, tenacious, dogged, unwavering, unflagging
+"constant vigilance"
+antonyms:	fitful, inconstant
+remaining the same over a period of time.
+"the company has kept its prices fairly constant"
+synonyms:	consistent, regular, steady, uniform, even, invariable, unvarying, unchanging, undeviating, unfluctuating
+"a constant speed"
+antonyms:	variable
+(of a person) unchangingly faithful and dependable.
+synonyms:	faithful, loyal, devoted, true, fast, firm, unswerving; More
+steadfast, staunch, dependable, trustworthy, trusty, reliable, dedicated, committed
+"a constant friend"
+antonyms:	fickle
+noun
+noun: constant; plural noun: constants
+1.
+a situation or state of affairs that does not change.
+"the condition of struggle remained a constant"
+synonyms:	unchanging factor, given
+"dread of cancer has been a constant"
+MATHEMATICS
+a quantity or parameter that does not change its value whatever the value of the variables, under a given set of conditions.
+PHYSICS
+a number expressing a relation or property that remains the same in all circumstances, or for the same substance under the same conditions.
+Origin
+
+late Middle English (in the sense ‘staying resolute or faithful’): from Old French, from Latin constant- ‘standing firm,’ from the verb constare, from con- ‘with’ + stare ‘stand.’ The noun senses date from the mid 19th century.
+
+According to the dictionary wiki don't know everything or idk but it was like that
