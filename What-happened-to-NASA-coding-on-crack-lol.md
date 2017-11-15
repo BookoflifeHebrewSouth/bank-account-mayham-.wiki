@@ -1,3 +1,5 @@
 They fell in love 
 https://en.m.wikipedia.org/wiki/Golden
 Then they came to there sense where's the order of chivalry William proxmieres common sense taxes people in this world 
+https://en.m.wikipedia.org/wiki/Lorenz_system#/media/File%3AA_Trajectory_Through_Phase_Space_in_a_Lorenz_Attractor.gif
+Maybe things got scary 
