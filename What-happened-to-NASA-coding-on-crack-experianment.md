@@ -49,4 +49,4 @@ Origin
 
 late Middle English (in the sense ‘staying resolute or faithful’): from Old French, from Latin constant- ‘standing firm,’ from the verb constare, from con- ‘with’ + stare ‘stand.’ The noun senses date from the mid 19th century.
 
-According to the dictionary wiki don't know everything or idk but it was like that
+According to the dictionary wiki don't know everything or idk but it was like that I stepped over it twice once on the way and once on the way back like I kept dodgeing it 
