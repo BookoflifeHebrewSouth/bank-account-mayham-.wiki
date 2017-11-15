@@ -5,4 +5,5 @@ https://en.m.wikipedia.org/wiki/Lorenz_system#/media/File%3AA_Trajectory_Through
 Maybe things got scary or what spa phase are you in ? I can make fun of you to as long as I don't murder anyone. What is NASA saying about it all now doesn't anyone understand or speak up. Coding on crack means you can mess up the planet through depositorys and bank accounts and money moves on biblical scales type of madness. Add some 
 https://en.m.wikipedia.org/wiki/Algorithmic Gold bible standard and you on a role something happens the energy and fans start to role also. Some bitcoin generates but this happens a lot like mohecoins type of stuff. It's turning into https://en.m.wikipedia.org/wiki/Landgrave s and this is kinda messed up https://books.google.com/books?id=_WEOAAAAYAAJ&printsec=frontcover#v=snippet&q=Cherubim&f=false
 https://en.m.wikipedia.org/wiki/Louvre
-So what was the study on love about?
+So what was the study on love about? https://en.m.wikipedia.org/wiki/Golden_Fleece_Award
+What does this have to do with new world order and taxes. 
