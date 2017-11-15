@@ -5,3 +5,4 @@ The monetary and the alignment a rightous name for the It involves royalty
 Order of the bath queen  Victoria and someone that can protect woman and there children  
 According to legend the Hebrew saints made good patron saint sitters but something went wrong 
 Capital M probably means royalty and for some reason they are murdered and wiped out in the western hemesphere 
+Why did the order me to cease and dismiss what didn't anyone understand 
