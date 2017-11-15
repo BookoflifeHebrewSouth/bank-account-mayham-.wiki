@@ -28,3 +28,4 @@ Does Victoria's orders of the bath find themselves in the same algorthm?
 https://en.m.wikipedia.org/wiki/Royal_Order_of_the_Seraphim
 
 What is sweedons order of the serafim ???
+Crack down at Wall Street journal.
