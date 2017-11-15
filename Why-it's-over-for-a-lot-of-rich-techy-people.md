@@ -3,5 +3,5 @@
 https://en.m.wikipedia.org/wiki/Code::Blocks Maybe I'll dump it all into my own depository 
 I'll just link it all manually
 The total eypgtion alignment is three pyramids one light gold standard of truth 
-
+https://en.m.wikipedia.org/wiki/Gold_standard
  
