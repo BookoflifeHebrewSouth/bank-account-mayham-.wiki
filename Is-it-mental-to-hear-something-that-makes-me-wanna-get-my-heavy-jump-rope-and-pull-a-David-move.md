@@ -5,4 +5,4 @@ ITS PROBABLY SCANTHAD OUT ARIYAN WHITE BOY FUCKING IT UP FOR HIS whole family  I
 Make sure you get ahold of him or the one who positioned him before everyone gets murdered 
 Hasn't Jennifer been doing this long time is she positioning I'm scanthad out on her inconprehened she set up everyone she would position angels or kids for murder 
 
-I heard there's a ilum group that's goes on some child torture algorthm they want your mind there and what are they can The be murdered rightously put them out of there misery altogether 
+I heard there's a ilum group that's goes on some child torture algorthm they want your mind there and what are they can The be murdered rightously put them out of there misery altogether don't torture them they are already suffering just to sleep 
