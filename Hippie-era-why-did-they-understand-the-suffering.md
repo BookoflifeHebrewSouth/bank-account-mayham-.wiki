@@ -1,0 +1,1 @@
+Notice how there was a lot of suffering medicating and understanding. 
