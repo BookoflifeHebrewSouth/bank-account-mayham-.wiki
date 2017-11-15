@@ -29,4 +29,4 @@ https://en.m.wikipedia.org/wiki/Royal_Order_of_the_Seraphim
 
 What is sweedons order of the serafim ???
 Crack down at Wall Street journal.
-I think someone in Spains Rothchild money order is trying to kill the Indian apache French Hebrew order.
+I think someone in Spains Rothchild money order is trying to kill the Indian apache French Hebrew order. It's generates Esperanza and crying lady so I'm very angry at whomever is trying to generate this 
