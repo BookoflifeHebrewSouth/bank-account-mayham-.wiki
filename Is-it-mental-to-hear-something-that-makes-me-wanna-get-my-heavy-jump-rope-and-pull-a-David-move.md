@@ -1,2 +1,2 @@
 Already did the mental run
-It's not funny I heard everyone ALGORTHMIA there 
+It's not funny I heard everyone ALGORTHMIA there a lot of vulnerable positions and f everyone I hear mine and dcfs in rightously f me over o I'll probably be on there murdurlus ALGORTHMIA one day to
