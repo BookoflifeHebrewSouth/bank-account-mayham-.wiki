@@ -3,4 +3,4 @@ It's not funny I heard everyone ALGORTHMIA there a lot of vulnerable positions a
 ITS EVIL TO IGNORE ANY ONE SUFFERING IT LEADS TO A MANDELA LEVETHON TRASENDENT YOUR GONNA KILL YOUR OWN ONE DAY ID YOU DONT SHUT THE FUCK UP TYPE. I know Murphy spirit wants to kill me so I can find an ALGORTHMIA to end the suffering all around 
 ITS PROBABLY SCANTHAD OUT ARIYAN WHITE BOY FUCKING IT UP FOR HIS whole family  IDK 
 Make sure you get ahold of him or the one who positioned him before everyone gets murdered 
-Hasn't Jennifer been doing this long time is she positioning I'm scanthad out on her inconprehened she set up everyone 
+Hasn't Jennifer been doing this long time is she positioning I'm scanthad out on her inconprehened she set up everyone she would position angels or kids for murder 
