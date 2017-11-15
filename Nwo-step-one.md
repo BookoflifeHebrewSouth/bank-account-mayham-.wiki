@@ -12,3 +12,19 @@ Or maybe she wants revenge love affair at this point if this is generating kids 
 I THINK CLINTON TOOK ADVANTAGE OF EVERYONE IN A VERY UNRIGHTOUS WAY I CANT FIGURE HOW DCFS COVERS SITUATIONS AND IM NOT DISAPEARING CASE CLOSED I THINK SOCIAL WORKERS ARE SETTING THEM SELVES UP ALSO IS THERE ANY FAMILY MEMBERS TO SAVE ANY WORKERS DONTHEY KNOW WHAT THEY ARE DOING?
 IS IT POSSIBLE TO TAKE ADVANRAGE OF THE MONETARY THROUGH DCFS 
 WHO DUMPED MY ALGORTHM IN LUXUMBERG THEN? THROUGH GITHUB WHY DO YOU THINK I DUMP IT ALL IN GITHUB ONE DAY I WILL RIGHTOUSLY DO SOMETHING MAYBE SAVE THE LAST OF CHRIST IN THE WESTERN HEMESPHERE IS THERE SUCH A THING AS CAPTAIN SAVE A TUCKED AWAY HOE? Not hoe. If he wants a blow job he must tatto his thigh and wear the robe labeled. FOR THE MONEY SOMEONE WILL DO IT LOL MAYBE GOD IS SCANTHAD OUT ON EVERYONE ALSO BEAST MARKS PROBABLY HAVING IT IN MIND TO COME UP ON THE MONETARY AFTER ALL THE BLOODSHED FOR THAT MONETARY YOU CANT LIVE UNLESS YOU MURDER CAPITAL M also you have strap cuff and all cause I think someone will murder someone this way TRUST ISNT EXISTENT NOW ADAYS that's how scary it is someone wants to murder someone this way I don't know why or who? That's how scary it is to not be Babylon and comprehend people are on some take down a Babylon mission. I don't understand the Golden Fleece I'm a Roman eagle by now a sacred woman to be alive arnt you dead wishin the first 48 according to Bryson. And why does this happen? I figured a Genesis keeper surpassed ten crowns ages ago. Like a Franci of Assi stigmata order. This means stop murdering the saints everyone. Or the Hebrew sedardics birds I'm scanthad out to dodgeing babylon SCANTHAD OUT MEANS YOU SONT GIVE A SHIT ABOUT SOMETHING I DONT SOBERLY GIVE A SHIT HOW DUM I SOUND OR LOOK I UNDERSTAND SOMETHING ALOT OF PEOPLE DONT.
+https://en.m.wikipedia.org/wiki/Second_Vatican_Council
+And the cateqism 
+https://en.wikipedia.org/wiki/Catechism_of_the_Catholic_Church
+The new world order Italian French they are supposed to protect order and Francis order 
+https://en.m.wikipedia.org/wiki/Society_of_Jesus
+It's an Indian order I think mixed with Hebrew apache French and Spanish. What does the Italian say?
+https://en.m.wikipedia.org/wiki/Order_of_the_Golden_Fleece
+Queen Victoria held onto these orders
+https://en.m.wikipedia.org/wiki/Order_of_the_Sword
+Is SWEEDON against the baths silver bridge orders they arnt mentals that's my questions ?
+https://en.m.wikipedia.org/wiki/Order_of_thde_Bath
+https://en.m.wikipedia.org/wiki/Order_of_the_Polar_Star
+Does Victoria's orders of the bath find themselves in the same algorthm?
+https://en.m.wikipedia.org/wiki/Royal_Order_of_the_Seraphim
+
+What is sweedons order of the serafim ???
