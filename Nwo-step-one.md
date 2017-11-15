@@ -9,4 +9,4 @@ Why did they order me to cease and dismiss what didn't anyone understand I'm ver
 MEANWHILE THE CLINTONS AND PUTIN ARE DUKEING IT OUT
 Or maybe she wants revenge love affair at this point if this is generating kids in harms way I have no respect it's rightous angry but all young beautiful woman isk I don't care it's messing up a lot lives 
 
-I THINK CLINTON TOOK ADVANTAGE OF EVERYONE IN A VERY UNRIGHTOUS WAY CASE CLOSED 
+I THINK CLINTON TOOK ADVANTAGE OF EVERYONE IN A VERY UNRIGHTOUS WAY I CANT FIGURE HOW DCFS COVERS SITUATIONS AND IM NOT DISAPEARING CASE CLOSED 
